@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7   # only for docs/make_figure.py

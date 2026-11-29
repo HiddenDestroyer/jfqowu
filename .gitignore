@@ -1,0 +1,50 @@
+# Python
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.env
+killswitch.env
+
+# Runtime state
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Coding-agent configuration — machine-local, contains absolute paths.
+# Must never be published.
+AGENTS.md
+CLAUDE.md
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports and local test artifacts
+reports/*.json
+reports/*.log
+reports/*.sqlite*
+
+# Simulator output written into the module directory by a documented run
+scripts/lighter_mm/equity_curve.png
